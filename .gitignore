@@ -1,0 +1,81 @@
+## .NET & ASP.NET Core .gitignore for EmployeeDemo.Api
+
+# Build results & publish outputs
+[Dd]ebug/
+[Dd]ebugPublic/
+[Rr]elease/
+[Rr]eleases/
+x64/
+x86/
+[Ww][Ii][Nn]32/
+[Aa][Rr][Mm]/
+[Aa][Rr][Mm]64/
+bld/
+[Bb]in/
+[Oo]bj/
+[Oo]ut/
+publish/
+artifacts/
+.dotnet/
+
+# Logs and runtime diagnostics
+[Ll]og/
+[Ll]ogs/
+*.log
+
+# .NET Core / NuGet artifacts
+project.lock.json
+project.fragment.lock.json
+*.nupkg
+*.snupkg
+*.binlog
+
+# IDE & Editor files
+.vs/
+.vscode/
+.idea/
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+*.DotSettings.user
+.DS_Store
+Thumbs.db
+~$*
+*~
+
+# Sensitive environment & local configuration files
+.env
+.env.*
+!.env.example
+appsettings.Local.json
+appsettings.*.local.json
+secrets.json
+*.secrets.json
+
+# Private certificates, keys, and local databases
+*.pfx
+*.p12
+*.pem
+*.key
+*.crt
+*.cer
+*.der
+*.db
+*.sqlite
+*.sqlite3
+
+# Test results & coverage
+[Tt]est[Rr]esult*/
+[Bb]uild[Ll]og.*
+TestResults/
+CodeCoverage/
+coverage*/
+*.coverage
+*.coveragexml
+TestResult.xml
+*.VisualState.xml
+nunit-*.xml
+
+# Scaffolding
+ScaffoldingReadMe.txt

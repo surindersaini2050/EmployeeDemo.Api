@@ -1,0 +1,49 @@
+@EmployeeDemo.Api_HostAddress = http://localhost:5216
+
+### Liveness Check
+GET {{EmployeeDemo.Api_HostAddress}}/health/live
+Accept: application/json
+
+### Readiness & Database Check
+GET {{EmployeeDemo.Api_HostAddress}}/health
+Accept: application/json
+
+### OpenAPI Document (Development)
+GET {{EmployeeDemo.Api_HostAddress}}/openapi/v1.json
+Accept: application/json
+
+### List Employees (Array + Pagination Headers)
+GET {{EmployeeDemo.Api_HostAddress}}/api/employees?page=1&pageSize=20&sortBy=name&sortDirection=asc
+Accept: application/json
+
+### List Employees (Paginated Envelope)
+GET {{EmployeeDemo.Api_HostAddress}}/api/employees/paged?page=1&pageSize=10
+Accept: application/json
+
+### Get Employee by ID
+GET {{EmployeeDemo.Api_HostAddress}}/api/employees/1
+Accept: application/json
+
+### Create Employee
+POST {{EmployeeDemo.Api_HostAddress}}/api/employees
+Content-Type: application/json
+
+{
+  "name": "Jane Doe",
+  "email": "jane.doe@example.com",
+  "department": "Engineering"
+}
+
+### Update Employee
+PUT {{EmployeeDemo.Api_HostAddress}}/api/employees/1
+Content-Type: application/json
+
+{
+  "name": "Jane Doe",
+  "email": "jane.doe@example.com",
+  "department": "Platform Engineering"
+}
+
+### Delete Employee
+DELETE {{EmployeeDemo.Api_HostAddress}}/api/employees/1
+Accept: application/json

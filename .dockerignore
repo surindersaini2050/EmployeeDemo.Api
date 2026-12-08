@@ -1,0 +1,61 @@
+# Build, publish, and IDE outputs
+bin/
+obj/
+**/bin/
+**/obj/
+publish/
+out/
+artifacts/
+.dotnet/
+.vs/
+.vscode/
+.idea/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+*.binlog
+
+# Git, documentation, and local-only scripts/requests
+.git/
+.gitignore
+.gitattributes
+Dockerfile*
+.dockerignore
+README.md
+render-build.sh
+*.http
+Properties/launchSettings.json
+
+# Logs and test outputs
+logs/
+**/[Ll]ogs/
+*.log
+tests/
+TestResults/
+coverage*/
+*.coverage
+*.coveragexml
+
+# Secrets, local overrides, example credential files, and certificates
+.env
+.env.*
+appsettings.Local.json
+appsettings.*.local.json
+appsettings.example.json
+secrets.json
+*.secrets.json
+*.pfx
+*.p12
+*.pem
+*.key
+*.crt
+*.cer
+*.der
+*.db
+*.sqlite
+*.sqlite3
+
+# OS metadata
+.DS_Store
+Thumbs.db
